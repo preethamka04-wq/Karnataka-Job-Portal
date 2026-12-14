@@ -1,0 +1,79 @@
+
+.post-job-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: #f1f5f9;
+}
+
+.post-job-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.post-job-card h1 {
+  text-align: center;
+  color: #173b67;
+  margin-bottom: 10px;
+}
+
+.post-job-card p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+.post-job-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.post-job-card label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 10px;
+}
+
+.post-job-card input,
+.post-job-card select,
+.post-job-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.post-job-card input:focus,
+.post-job-card select:focus,
+.post-job-card textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.post-job-card button {
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1769aa;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.post-job-card button:hover {
+  background: #104d80;
+}
+
+@media (max-width: 600px) {
+  .post-job-card {
+    padding: 22px;
+  }
+}

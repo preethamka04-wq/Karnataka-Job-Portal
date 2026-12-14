@@ -1,0 +1,79 @@
+
+.employer-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: #f1f5f9;
+}
+
+.employer-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.employer-card h1 {
+  color: #173b67;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.employer-card p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+.employer-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.employer-card label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 10px;
+}
+
+.employer-card input,
+.employer-card select,
+.employer-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.employer-card input:focus,
+.employer-card select:focus,
+.employer-card textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.employer-card button {
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1769aa;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.employer-card button:hover {
+  background: #104d80;
+}
+
+@media (max-width: 600px) {
+  .employer-card {
+    padding: 22px;
+  }
+}

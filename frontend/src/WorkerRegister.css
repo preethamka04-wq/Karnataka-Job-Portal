@@ -1,0 +1,133 @@
+
+.registration-page {
+  background: #f4f7f5;
+  padding: 60px 20px;
+  min-height: 100vh;
+}
+
+.registration-container {
+  max-width: 650px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.registration-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.registration-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e6f5ec;
+  color: #16834a;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 26px;
+}
+
+.registration-heading h1 {
+  color: #173c2b;
+  margin: 15px 0 8px;
+  font-size: 28px;
+}
+
+.registration-heading p {
+  color: #68766e;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.registration-form > label {
+  color: #263b30;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.registration-form input:not([type="checkbox"]),
+.registration-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5ded8;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+  border-color: #16834a;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 5px 0 12px;
+}
+
+.skill-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  background: #f5f9f6;
+  border: 1px solid #e0e9e3;
+  border-radius: 8px;
+  color: #34483b;
+  font-size: 14px;
+}
+
+.skill-option input {
+  accent-color: #16834a;
+}
+
+.register-submit {
+  margin-top: 18px;
+  padding: 15px;
+  background: #16834a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-submit:hover {
+  background: #10683a;
+}
+
+.form-note {
+  text-align: center;
+  color: #77837b;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .registration-container {
+    padding: 22px 16px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-heading h1 {
+    font-size: 23px;
+  }
+}
